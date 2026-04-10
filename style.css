@@ -1,0 +1,156 @@
+:root{
+  --branco-principal: #ffffff;
+  --cinza-secundaria: #c0c0c0;
+  --botao-azul: #167bf7;
+  --cor-de-fundo: #00030c;
+  --fonte-principal: 'inter'; 
+  --botao-azul-efeito: #397ed2; 
+}
+body{
+    background-color: var(--cor-de-fundo);
+    color: var(--branco-principal);
+     font-family: var(--font-principal);
+    font-size: 16px;
+    font-weight: 400;
+}
+    
+.principal{
+    background-image: url(Background.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    align-items: center;
+    text-align: center;
+}
+.container{
+    height:100vh;
+    display: grid;
+     grid-template-columns: 50% 50%;
+}
+ .container__botao{
+    background-color: var(--botao-azul);
+    color: var(--branco-principal);
+    border-radius: 5px;
+    padding: 1em;
+     display: block;
+     text-decoration: none;
+    margin-bottom: 0.5em ;
+    border: 2px solid var(--branco-principal);
+}
+
+.botao_secundario{
+        background-color: var(--botao-azul);
+        border: 2px solid var(--branco-principal)
+ }
+ .container__descricao{
+    padding: 2em;
+ }
+
+ .container_aviso{
+    font-size: 12px;
+    color: var(--cinza-secundaria);
+ }
+.container_titulo{
+        font-size: 12px;
+        font-weight: 700;
+}
+.secundario__imagem{
+        margin: 1em 0 2em 0
+}
+.container_caixa{
+        margin: 0 6em;
+}
+ *{
+        margin: 0;
+        padding: 0;
+}
+.secundario__imagem{
+        width:80%;
+ }
+.secundario{
+        align-items: center;
+        margin: 0 10em;
+}
+.descricao_titulo{
+        font-weight: 700;
+        font-size: 48px;
+        color: var(--branco-principal);
+        margin-bottom: 0.1em;
+}
+.descricao_texto{
+        font-weight: 400;
+        font-size: 16px;
+        color: var(--cinza-secundaria);
+}
+
+/*terceira parte*/
+.secundario{
+    align-items: center;
+    margin: 0 5em;
+}
+.botao_secundario{
+    display: inline-block;
+    margin-top: 1em;
+}.descricao_texto{
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--cinza-secundaria);
+}
+.container__descricao{
+    padding: 2em;
+}
+/*dispositivos*/
+.dispositivos_listas{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 5em 0;
+}
+.dispositivos{
+    text-align: center;
+}
+.dispositivos_titulo{
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--branco-principal);
+}
+.lista_itens{
+    font-size: 32px;
+    color: var(--branco-principal);
+}
+/*rodape*/
+
+
+.rodape{
+    text-align: center;
+    margin: 5em 3em;
+}
+
+.rodape_lista{
+    color: var(--branco-principal);
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    text-decoration: none;
+    margin: 3em 0em;
+}
+.lista_link a{
+    text-decoration: none;
+    color: var(--branco-principal);
+    margin: 1.5em;
+}
+
+.rodape_texto{
+    margin: 1em 0;
+    font-size: 14px;
+}
+
+.lista_link a:hover{
+    color: var(--botao-azul);
+}
+
+.container_link a:hover {
+
+    background-color: var(--botao-azul-efeito);
+    color: var(--cor-de-fundo);
+    background-color:rgb(4, 33, 33);
+}
